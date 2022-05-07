@@ -1,5 +1,4 @@
 
-### Pros y contras
 | Pros | Contras |
 | --- | --- |
 | Son pruebas económicas porque no requieren tantas horas de humano y la mayor parte de la carga se asigna a máquinas de cómputo que pueden trabajar 24/7. | Al utilizar datos aleatorios es muy probable que la ejecución de las pruebas se quede detenida en una misma interfaz. |
