@@ -1,0 +1,19 @@
+## Resamble.js
+
+| **Pros**                                                                                                                                                                     | **Contras**                                                                                                                              |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| Facilidad para ver diferencias entre varias imágenes al realizar una comparación de todos los píxeles de cada una. |  Requiere que algunas etapas intervención de un humano para definir si los hallazgos corresponden a problemas de interfaz. |
+| Facilidad en la ejecución de pruebas las cuales se pueden realizar de forma paralela con el desarrollo. | No permite encontrar las diferencias en textos, por lo tanto si de una versión a otra se modifica o elimina algún texto no es reportado por la herramienta de forma precisa, ya que no hay una descripción de hallazgos y solo se tiene el porcentaje de diferencia. |
+| Son bastante rápidas y se basan en principios sencillos.     |Los porcentajes de diferencia calculados no son absolutos y pueden variar según la herramienta.   
+| Facilidad de personalización al ser extensible con javascript y node.js.                                                                            | No tiene funcionalidades preconstruidas para la generación del informe. |
+| Se pueden realizar pruebas en navegadores "chromium", "webkit", "firefox"||
+
+## Backstop.js
+
+| **Pros**                                                                                                                                                                     | **Contras**                                                                                                                              |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| Facilidad para ver diferencias entre varias imágenes al realizar una comparación de todos los píxeles de cada una e indicar de acuerdo con un umbral de diferencia definido previamente si la prueba pasa o no. |  Requiere que algunas etapas intervención de un humano para definir si los hallazgos corresponden a problemas de interfaz. |
+| Integra la comparación de imágenes con el manejo de escenarios y su ejecución en un navegador. |  Limita el alcance de la prueba ya que se basa en Puppeteer, este es una librería que permite automatizar los navegadores de Chrome únicamente.    |
+| Son bastante rápidas y se basan en principios sencillos.     |Los porcentajes de diferencia calculados no son absolutos y pueden variar según la herramienta usada.   
+| Es una herramienta mas robusta, cuenta con mayor documentación y mas funcionalidades que ResembleJS.                                                                           | No permite encontrar las diferencias en textos, por lo tanto si de una versión a otra se modifica o elimina algún texto no es reportado por la herramienta de forma precisa, ya que no hay una descripción de hallazgos y solo se tiene el porcentaje de diferencia. |
+| Cuenta con una plantilla nativa para generar el informe de VRT. |
