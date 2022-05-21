@@ -15,7 +15,7 @@ Estos fueron implementados en el runtime haciendo el uso de la librería faker y
 
 * Escenarios implementados con pool de datos seudo aleatorios: 6 
 
-Estos fueron implementados desde arreglos haciendo el uso de la librería faker y su declaración en un arreglo con el propósito de generar diferentes tipos de datos que permitieran la pruebas con enfoque positivo y negativo. 
+Estos fueron implementados desde arreglos haciendo el uso de la librería faker con el propósito de generar diferentes tipos de datos que permitieran la pruebas con enfoque positivo y negativo. 
 
  
 ### 2. Escenarios asociados a la funcionalidad de editar perfil y navegación 
@@ -30,7 +30,7 @@ Estos utilizaron datos cargados desde arreglos que previamente fueron ingresados
 
 * Escenarios implementados con pool de datos seudo aleatorios: 10 
 
-Estos fueron implementados desde arreglos haciendo el uso de la librería faker y su declaración en un arreglo con el propósito de generar diferentes tipos de datos que permitieran la pruebas con enfoque positivo y negativo. 
+Estos fueron implementados desde arreglos haciendo el uso de la librería faker con el propósito de generar diferentes tipos de datos que permitieran la pruebas con enfoque positivo y negativo. 
 
 * Escenarios implementados con datos aleatorios: 10
 
