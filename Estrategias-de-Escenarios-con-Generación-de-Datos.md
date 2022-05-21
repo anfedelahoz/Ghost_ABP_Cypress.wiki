@@ -18,7 +18,7 @@ Estos fueron implementados haciendo el uso de la librería faker y sus diferente
 Estos fueron implementados haciendo el uso de la librería faker y su declaración en un arregle con el propósito de generar diferentes tipos de datos que permitieran la pruebas con enfoque positivo y negativo. 
 
  
-### 3. Escenarios asociados a la funcionalidad de editar perfil y navegación 
+### 2. Escenarios asociados a la funcionalidad de editar perfil y navegación 
 
 La estrategia utilizada para probar las funcionalidades de Editar perfil consistió en integrar a treinta (30) escenarios de pruebas la generación de pool de datos a-priori, pool de datos aleatorio dinámico y escenarios aleatorios con la siguiente distribución: 
 
