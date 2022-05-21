@@ -50,4 +50,4 @@ Estos utilizaron datos cargados desde arreglos que previamente fueron ingresados
 
 * Escenarios implementados con datos aleatorios: 30 
 
-Estos fueron implementados  haciendo el uso de la librería faker y sus diferentes métodos para generar diferentes tipos de data que permitieran la pruebas con enfoque positivo y negativo. 
+Estos fueron implementados en el runtime haciendo el uso de la librería faker y sus diferentes métodos para generar diferentes tipos de data que permitieran la pruebas con enfoque positivo y negativo. 
