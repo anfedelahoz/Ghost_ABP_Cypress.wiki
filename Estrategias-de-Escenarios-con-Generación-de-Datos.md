@@ -37,6 +37,12 @@ Estos fueron implementados desde arreglos haciendo el uso de la librería faker 
 Estos fueron implementados en el runtime haciendo el uso de la librería faker y sus diferentes métodos para generar diferentes tipos de datos que permitieran la pruebas con enfoque positivo y negativo. 
 
 ### 3. Escenarios asociados a las funcionalidades de crear página y miembro 
+Estos fueron implementados en el runtime haciendo el uso de la librería faker y sus diferentes métodos para generar diferentes tipos de datos que permitieran la pruebas con enfoque positivo y negativo, también se genero una estructura JSON con datos aleatorios desde https://www.mockaroo.com, que sirvieron de entrada de datos psudoaleatorios.
+* Escenarios implementados con datos aleatorios: 10 
+* Escenarios implementados con pool de datos seudo aleatorios: 4 
+* Escenarios implementados con datos a-priori: 16 
+
+por cada escenario se creo un objeto que simulaba un DTO (data transfer object) , para alimentar las entradas de cada prueba
 
  
 
